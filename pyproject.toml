@@ -39,8 +39,8 @@ moodle-watch = "moodle_watch.cli:main"
 moodle-watch-server = "moodle_watch.server:main"
 
 [project.urls]
-Homepage = "https://github.com/Valej18/moodle-watch"
-Issues = "https://github.com/Valej18/moodle-watch/issues"
+Homepage = "https://github.com/berz1ngue/moodle-watch"
+Issues = "https://github.com/berz1ngue/moodle-watch/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["moodle_watch"]
